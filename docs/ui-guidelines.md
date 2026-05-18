@@ -1,47 +1,18 @@
 ﻿# UI Guidelines - Pippo
 
+## Objetivo
+Garantir interface clara, consistente e rápida de usar para monitoramento da planta.
+
 ## Direção Visual
-- Estilo: Glassmorphism
-- Base visual: clean, premium, legível
-- Atmosfera: moderna, suave e confiável
+- Estilo: Glassmorphism clean
+- Leitura de status em primeiro plano
+- Componentes consistentes entre telas
 
-## Princípios de Interface
-- Priorizar leitura rápida de estado
-- Reduzir passos para ações críticas
-- Manter consistência de componentes entre telas
+## Regras Essenciais
+- Cards translúcidos com contraste legível
+- Estados semânticos obrigatórios: `Saudável`, `Atenção`, `Crítico`
+- Feedback visual para: carregando, sem conexão e erro de leitura
+- Bottom Navigation fixa: Home, Planta, Automação, Histórico, Perfil
 
-## Componentes-Chave
-- Cards translúcidos com blur suave
-- Bordas arredondadas (referência: 24px)
-- Ícones outline minimalistas
-- Sombras leves para profundidade
-
-## Tipografia
-- Referência estética: estilo SF Pro
-- Regras: contraste alto, hierarquia forte, textos curtos
-
-## Cores e Estados
-- Fundo com gradiente suave
-- Estados semânticos:
-  - Saudável
-  - Atenção
-  - Crítico
-- Cada estado deve ter cor + texto + ação sugerida
-
-## Motion
-- Transições suaves entre telas
-- Microinterações em botões e toggles
-- Atualização de dados sem movimentos bruscos
-
-## Navegação
-- Bottom Navigation com 5 abas:
-  - Home
-  - Planta
-  - Automação
-  - Histórico
-  - Perfil
-
-## Acessibilidade Básica
-- Texto legível em fundos translúcidos
-- Áreas de toque confortáveis
-- Feedback visual claro para sucesso/erro
+## Fonte de Verdade
+- Estrutura de tela e fluxo: `docs/product-requirements.md` (seção 8)

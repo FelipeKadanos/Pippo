@@ -47,6 +47,7 @@ Aplicativo para controle e visualização de uma smart planter chamada **Pippo**
 ```text
 PippoV3/
 ├─ Firmware-Esp32/   # código embarcado do ESP32
+├─ docs/             # documentação de produto/execução
 ├─ README.md         # documentação principal
 └─ instr.md          # instruções originais da atividade
 ```
@@ -56,3 +57,18 @@ PippoV3/
 - **Aluno:** Felipe Eduardo Kadanos
 - **RGM:** 41277473
 - **Data:** 17/05/2026
+
+
+## Objetivo da fase atual
+Entregar um MVP funcional até 20/05/2026, com aplicação prática dos 5 pilares de OOP:
+- Herança
+- Classe abstrata
+- Interface
+- Encapsulamento
+- Polimorfismo
+
+## Documentação essencial
+- Escopo funcional e wireframe: `docs/product-requirements.md`
+- Execução do MVP por tela: `docs/p0-checklist.md`
+- Próximas ações da sessão: `docs/next-actions.md`
+- Decisões de escopo: `docs/decisions.md`

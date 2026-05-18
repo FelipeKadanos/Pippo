@@ -1,38 +1,19 @@
 ﻿# Pippo Vision
 
 ## Resumo
-Pippo é um app para smart planter com foco em monitoramento, automação básica e experiência simples para uso diário.
+App Android para monitorar a planta, mostrar estado com clareza e permitir ações simples de cuidado.
 
-## Objetivo
-Criar um aplicativo Android que permita acompanhar a saúde da planta e executar ações de cuidado com segurança e clareza.
+## Escopo da Fase Acadêmica (até 20/05/2026)
+- Plataforma: Android (Java)
+- MVP: Onboarding, Home, Planta, Automação, Histórico e Perfil
+- Comunicação: BLE para setup, Wi-Fi/MQTT para operação
+- RF03 (rega manual) fora do escopo inicial da entrega
 
-## Público-Alvo
-- Primário: Felipe e família (especialmente a mãe do Felipe)
-- Secundário (futuro): clientes residenciais
-- Terciário (futuro): produtores
+## Público
+- Primário: uso familiar
+- Pós-entrega: expansão para clientes residenciais
 
-## Problemas que o App Resolve
-- Falta de acompanhamento contínuo da planta
-- Dificuldade de decidir quando regar
-- Pouca visibilidade de dados ambientais relevantes
-
-## Escopo Atual (Faculdade até 20/05/2026)
-- App Android em Java
-- Monitoramento de sensores principais
-- Ações básicas de automação e rega manual
-- Aplicação explícita de OOP:
-  - Herança
-  - Classe abstrata
-  - Interface
-  - Encapsulamento
-  - Polimorfismo
-
-## Visão Pós-Entrega
-- Migrar para Kotlin com arquitetura revisada
-- Reavaliar funcionalidades com base no uso real
-- Evoluir para versão mais robusta e escalável
-
-## Critérios de Sucesso da Fase Atual
-- Fluxo principal funcional: conectar, monitorar, agir
-- Documentação clara para defesa acadêmica
-- Base técnica organizada para evolução futura
+## Critérios de Sucesso
+- Fluxo principal funcionando: conectar, monitorar, agir
+- Base organizada para migração futura para Kotlin
+- Evidência prática dos 5 pilares de OOP na defesa
